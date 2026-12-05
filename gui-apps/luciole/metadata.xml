@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>you@example.com</email>
+		<name>Your Name</name>
+	</maintainer>
+	<use>
+		<flag name="7zip">Support encrypted 7z archives</flag>
+		<flag name="ffmpeg">Video and audio thumbnails and metadata</flag>
+		<flag name="pdf">PDF thumbnails and metadata via poppler</flag>
+		<flag name="portal">Allow using Luciole as the Open/Save file picker through xdg-desktop-portal</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">noctalia-dev/luciole</remote-id>
+	</upstream>
+</pkgmetadata>
